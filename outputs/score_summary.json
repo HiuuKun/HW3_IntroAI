@@ -1,0 +1,77 @@
+{
+  "data_seed": 42,
+  "dataset_sha256": "2041e0bfaaf0e297e0fa9625f8a30ea7267d80ab1c0aeb20657486fe1985f996",
+  "ga_seed": 42,
+  "room_closures": 30,
+  "rooms_with_closures": 21,
+  "changed_teachers": 115,
+  "population_size": 30,
+  "generations": 1000,
+  "baseline": {
+    "soft_score": 1595,
+    "soft_penalties": {
+      "professor_gaps": 232,
+      "professor_split_days": 220,
+      "course_half_day_mismatches": 272,
+      "room_size_excess": 651,
+      "favorite_penalty": 220
+    },
+    "hard_violations": 0,
+    "hard_constraint_counts": {
+      "missing_sections": 0,
+      "unknown_sections": 0,
+      "wrong_session_counts": 0,
+      "invalid_times": 0,
+      "non_separated_days": 0,
+      "simultaneous_section_sessions": 0,
+      "unknown_rooms": 0,
+      "undersized_rooms": 0,
+      "room_unavailable": 0,
+      "room_collisions": 0,
+      "professor_collisions": 0,
+      "professor_sessions_over_limit": 0,
+      "missing_teachers": 0,
+      "unknown_teacher_sections": 0,
+      "unknown_teachers": 0,
+      "unqualified_teachers": 0
+    },
+    "professors_with_at_least_one_favorite": 38,
+    "professors_total": 60,
+    "sections": 480,
+    "sessions": 960
+  },
+  "final": {
+    "soft_score": 1092,
+    "soft_penalties": {
+      "professor_gaps": 134,
+      "professor_split_days": 160,
+      "course_half_day_mismatches": 199,
+      "room_size_excess": 599,
+      "favorite_penalty": 0
+    },
+    "hard_violations": 0,
+    "hard_constraint_counts": {
+      "missing_sections": 0,
+      "unknown_sections": 0,
+      "wrong_session_counts": 0,
+      "invalid_times": 0,
+      "non_separated_days": 0,
+      "simultaneous_section_sessions": 0,
+      "unknown_rooms": 0,
+      "undersized_rooms": 0,
+      "room_unavailable": 0,
+      "room_collisions": 0,
+      "professor_collisions": 0,
+      "professor_sessions_over_limit": 0,
+      "missing_teachers": 0,
+      "unknown_teacher_sections": 0,
+      "unknown_teachers": 0,
+      "unqualified_teachers": 0
+    },
+    "professors_with_at_least_one_favorite": 60,
+    "professors_total": 60,
+    "sections": 480,
+    "sessions": 960
+  },
+  "soft_score_reduction": 503
+}
