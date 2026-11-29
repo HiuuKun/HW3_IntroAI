@@ -5,7 +5,7 @@ Requires Python 3.10+; the experiment uses only the standard library.
 Run from this folder:
 
 ```sh
-python main.py --dataset dataset.json --data-seed 42 --seed 42 --population 30 --generations 100
+python main.py --dataset dataset.json --data-seed 42 --seed 42 --population 30 --generations 1000
 python -m unittest -v
 ```
 
