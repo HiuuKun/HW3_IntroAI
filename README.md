@@ -1,4 +1,4 @@
-# CO3061 HW3 — Genetic Algorithm Timetabling (Bonus)
+# CO3061 HW3 — Genetic Algorithm Timetabling
 
 Requires Python 3.10+; the experiment uses only the standard library.
 
