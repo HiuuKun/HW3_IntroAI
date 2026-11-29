@@ -26,7 +26,3 @@ The supplied dataset is fixed and is loaded rather than overwritten. To generate
 - A repeat with a different Python hash seed produced byte-identical output files.
 
 In addition to the requested mutation operators, the initial population uses a favorite-aware teacher reassignment heuristic to overcome sparse mutual qualifications. It preserves feasibility and does not change the 35/35/30 mutation-attempt probabilities. Favorite coverage is a soft objective, so other seeds are not guaranteed to reach 60/60.
-
-**Before submitting:** fill in the full names and contribution percentages in the report (not provided), and rename the ZIP according to the assignment instructions (`HW3_YOURNAME.zip`).
-
-To edit group information and regenerate the PDF, edit the group paragraph in `build_report.py`, install the optional report dependencies (`python -m pip install reportlab svglib`), and run `python build_report.py`. These packages are not needed to run the GA or tests.
